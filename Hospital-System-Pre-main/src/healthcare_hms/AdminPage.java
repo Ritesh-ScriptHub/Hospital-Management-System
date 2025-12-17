@@ -206,7 +206,7 @@ public class AdminPage extends JFrame implements ActionListener {
                     new StaffManagementPage();
                     break;
                 // case "Manage Departments":
-                //     new SearchRoomPage();
+                //     new DepartmentPage("admin");
                 //     break;
                 // case "Inventory":
                 //     new DischargePage();
